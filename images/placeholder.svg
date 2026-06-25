@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Duct cleaning placeholder image">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E1DED5"/>
+      <stop offset="100%" stop-color="#C8C3B5"/>
+    </linearGradient>
+    <linearGradient id="duct" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A6B0BD"/>
+      <stop offset="100%" stop-color="#6F7C8E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Ductwork -->
+  <rect x="120" y="180" width="560" height="120" rx="14" fill="url(#duct)" stroke="#4A5867" stroke-width="3"/>
+  <rect x="160" y="200" width="40" height="80" fill="#4A5867" opacity="0.25"/>
+  <rect x="220" y="200" width="40" height="80" fill="#4A5867" opacity="0.25"/>
+  <rect x="280" y="200" width="40" height="80" fill="#4A5867" opacity="0.25"/>
+  <rect x="340" y="200" width="40" height="80" fill="#4A5867" opacity="0.25"/>
+  <rect x="400" y="200" width="40" height="80" fill="#4A5867" opacity="0.25"/>
+  <rect x="460" y="200" width="40" height="80" fill="#4A5867" opacity="0.25"/>
+  <rect x="520" y="200" width="40" height="80" fill="#4A5867" opacity="0.25"/>
+  <rect x="580" y="200" width="40" height="80" fill="#4A5867" opacity="0.25"/>
+  <!-- Vent register -->
+  <rect x="340" y="320" width="120" height="100" rx="6" fill="#0F2A3F" opacity="0.85"/>
+  <line x1="360" y1="340" x2="440" y2="340" stroke="#F7F5F0" stroke-width="3"/>
+  <line x1="360" y1="360" x2="440" y2="360" stroke="#F7F5F0" stroke-width="3"/>
+  <line x1="360" y1="380" x2="440" y2="380" stroke="#F7F5F0" stroke-width="3"/>
+  <line x1="360" y1="400" x2="440" y2="400" stroke="#F7F5F0" stroke-width="3"/>
+  <!-- Airflow arrows -->
+  <g fill="#C56B2C">
+    <polygon points="510,360 540,350 540,355 580,355 580,365 540,365 540,370"/>
+    <polygon points="510,390 540,380 540,385 580,385 580,395 540,395 540,400"/>
+  </g>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#36465A" font-style="italic">Replace this placeholder image before publishing.</text>
+</svg>
